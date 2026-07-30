@@ -5,7 +5,7 @@
 [![Built with tldraw](https://img.shields.io/badge/built%20with-tldraw-black)](https://tldraw.dev)
 
 **An infinite whiteboard where the AI can read your handwriting and draw its
-answer back — exactly where you point.**
+answer back —  where you point.**
 
 Sketch a flowchart, draw an arrow off the end of it, and ask "what goes here?"
 The answer lands at the tip of *that* arrow, not somewhere nearby. Built on
